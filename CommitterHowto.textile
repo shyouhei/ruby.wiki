@@ -7,7 +7,7 @@ h2. Mise en place
 % git svn init -s --prefix=origin/ svn+ssh://svn@ci.ruby-lang.org/ruby
 % git svn fetch</pre>
 
-This might take a few minutes (YMMV).  Take a cup of coffee.
+This might take quite a while (YMMV).  Take a cup of coffee. Or three.
 
 After that your repository behaves as if you converted ci-repository directly into git.
 
@@ -15,25 +15,31 @@ h2. Create a branch.
 
 First take a look at
 <pre>% git branch -r</pre>
-and you will see many branches under origin/*.  Choose appropriate branch for your hack, and make a local branch from that.
+and you will see many branches under origin/*.  Of particular interest are @origin/trunk@ (head of Ruby 1.9.x) and @origin/trunk@ (head of Ruby 1.8.x). Choose the appropriate branch for your hack and make a local branch from that:
 <pre>% git checkout -b my_feature origin/trunk</pre>
-Here I chose origin/trunk for my feature's upstream branch.
+Here I chose @origin/trunk@ for my feature's upstream branch.
 
 h2. Enjoy your happy time.
 
-You are a committer so I do not explain this stage.  You should have known how.
+You can use git normally, including creating other branches, merging, etc... You are a committer so I do not explain this stage since you probably know how.
 
 h2. Push your changes into upstream repository.
 
-Once you are so sure you should apply your changes worldwide, do so.
-<pre>% git svn dcommit</pre>
+Once you are sure you should apply your changes worldwide, begin with:
+<pre>% git svn rebase</pre>
 
-h2. Delete your local branch
+This will bring your branch up to date with the upstream svn repository and rebase your changes. After fixing any conflicts you may commit your changes with:
+<pre>% git svn dcommit</pre>
+The changes are now in the official svn repository!
+
+You can notice with @git log@ that git svn has appended to your commits a line with a "git-svn-id" that shows the svn revision number.
+
+h2. Another hack
+
+Now go back to hacking.  Enjoy!
+
+h2. Notes: deleting your local branch
 
 Your local branch may be deleted after you have merged it into upstream repository.  But you should not be on that branch when you delete that.
 <pre>% git checkout trunk
 % git branch -d my_feature</pre>
-
-h2. Another hack
-
-Now go back to the top of this page and continue hacking.  Enjoy!

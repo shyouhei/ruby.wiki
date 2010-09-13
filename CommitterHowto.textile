@@ -16,7 +16,7 @@ h2. Create a branch.
 First take a look at
 <pre>% git branch -r</pre>
 and you will see many branches under origin/*.  Choose appropriate branch for your hack, and make a local branch from that.
-<pre>% git checkout -b my_feature orogin/trunk</pre>
+<pre>% git checkout -b my_feature origin/trunk</pre>
 Here I chose origin/trunk for my feature's upstream branch.
 
 h2. Enjoy your happy time.

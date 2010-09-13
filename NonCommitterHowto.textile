@@ -17,3 +17,9 @@ and push your branch.
 <pre>% git push github mybranch</pre>
 
 Then send me a pull request.  I cannot promise (that depends on your branch's content,) but I may perhaps merge your branch to mine.
+
+h2. Feature requests vs.  Bug fixes
+
+I sometimes reply to you saying "send us a feature request", because a pull request to improve ruby should be peer-reviewed by core team.  It is fairly simple to do so, just visit http://redmine.ruby-lang.org/projects/ruby/issues/new and submit a "Tracker: Feature" issue.  I can merge your changes once you have persuaded them.
+
+OTOH I can directly pull your changes when that is a fix for some issue(s).  Don't hesitate to request me first.  When needed I will redirect you to the redmine.

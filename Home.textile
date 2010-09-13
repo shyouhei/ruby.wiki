@@ -15,3 +15,15 @@ A. Mainly due to ssh key passphrase, I have not made it fully automated to updat
 h3. Q. I'm a committer and I want to commit to the Ruby's canonical repository, not by sending pull requests.  Can I?
 
 A. Yes. You can do a <tt>git svn dcommit</tt>, but you need a few more steps to do before you can trigger that.  See [[CommitterHowto]].
+
+h3. Q. There are so many branches!  Which one should I use?
+
+A. Those tags/* branches are for svn tag (created by git-svn).  You can ignore them.  I will write [[BranchesExplored]] some day.
+
+h3. Q. I found a bug!
+
+A. Report it. "http://redmine.ruby-lang.org/projects/ruby/issues/new":http://redmine.ruby-lang.org/projects/ruby/issues/new
+
+h3. Q. Are there any more info about Ruby development?
+
+A. Ruby's ITS has this kind of info in its own wiki.  Take a look at "http://redmine.ruby-lang.org/wiki/ruby":http://redmine.ruby-lang.org/wiki/ruby

@@ -2,9 +2,13 @@ h1. The Ruby programming language, unofficial mirror.
 
 h2. Q&A
 
-h3. Q. Why another Ruby mirror? There is already "rubyspec/matzruby":http://github.com/rubyspec/matzruby
+h3. Q. Why another Ruby mirror? There is already rubyspec/matzruby
 
-A. Well, the main problem (for me) with rubyspec/matzruby is that it's a read-only repository (and I'm a committer).  When I want to use git to develop Ruby I have to make another mirror for me.
+A. Status changed and now that we have "official ruby mirror":http://github.com/ruby/ruby, the description below is a bit obsolete.  This repo is now for mainly historical reasons.
+
+-- 
+
+The main problem (for me) with "rubyspec/matzruby":http://github.com/rubyspec/matzruby was that it's a read-only repository (and I'm a committer).  When I want to use git to develop Ruby I have to make another mirror for me.
 
 Another big reason for this repo for you is that when you fork this project, you can pull-request.  I can commit to the Ruby's main repository.  See [[NonCommitterHowto]].
 

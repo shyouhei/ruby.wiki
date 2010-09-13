@@ -7,7 +7,7 @@ h2. Mise en place
 % git svn init -s --prefix=origin/ svn+ssh://svn@ci.ruby-lang.org/ruby
 % git svn fetch</pre>
 
-This might take quite a while (YMMV).  Take a cup of coffee. Or three.
+This might take quite a while (YMMV(Your Milage May Vary)).  Take a cup of coffee. Or three.
 
 After that your repository behaves as if you converted ci-repository directly into git.
 

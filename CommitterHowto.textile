@@ -1,0 +1,39 @@
+h1. Ruby committer's happy hacking life with github
+
+h2. Mise en place
+
+<pre>% git clone git://github.com/shyouhei/ruby.git
+% cd ruby
+% git svn init -s --prefix=origin/ svn+ssh://svn@ci.ruby-lang.org/ruby
+% git svn fetch</pre>
+
+This might take a few minutes (YMMV).  Take a cup of coffee.
+
+After that your repository behaves as if you converted ci-repository directly into git.
+
+h2. Create a branch.
+
+First take a look at
+<pre>% git branch -r</pre>
+and you will see many branches under origin/*.  Choose appropriate branch for your hack, and make a local branch from that.
+<pre>% git checkout -b my_feature orogin/trunk</pre>
+Here I chose origin/trunk for my feature's upstream branch.
+
+h2. Enjoy your happy time.
+
+You are a committer so I do not explain this stage.  You should have known how.
+
+h2. Push your changes into upstream repository.
+
+Once you are so sure you should apply your changes worldwide, do so.
+<pre>% git svn dcommit</pre>
+
+h2. Delete your local branch
+
+Your local branch may be deleted after you have merged it into upstream repository.  But you should not be on that branch when you delete that.
+<pre>% git checkout master
+% git branch -d my_feature</pre>
+
+h2. Another hack
+
+Now go back to the top of this page and continue hacking.  Enjoy!

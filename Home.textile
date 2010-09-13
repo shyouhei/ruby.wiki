@@ -14,7 +14,7 @@ A. Mainly due to ssh key passphrase, I have not made it fully automated to updat
 
 h3. Q. I'm a committer and I want to commit to the Ruby's canonical repository, not by sending pull requests.  Can I?
 
-A. Yes. You can do a <tt>git svn dcommit</tt>, but you need a few more steps to do before you can trigger that.  See [[CommitterHowto]].
+A. Yes. You can do a @git svn dcommit@, but you need a few more steps to do before you can trigger that.  See [[CommitterHowto]].
 
 h3. Q. There are so many branches!  Which one should I use?
 

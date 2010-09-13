@@ -2,7 +2,7 @@ h1. Ruby committer's happy hacking life with github
 
 h2. Mise en place
 
-<pre>% git clone git://github.com/shyouhei/ruby.git
+<pre>% git clone git://github.com/ruby/ruby.git
 % cd ruby
 % git svn init -s --prefix=origin/ svn+ssh://svn@ci.ruby-lang.org/ruby
 % git svn fetch</pre>
@@ -15,7 +15,7 @@ h2. Create a branch.
 
 First take a look at
 <pre>% git branch -r</pre>
-and you will see many branches under origin/*.  Of particular interest are @origin/trunk@ (head of Ruby 1.9.x) and @origin/trunk@ (head of Ruby 1.8.x). Choose the appropriate branch for your hack and make a local branch from that:
+and you will see many branches under origin/*.  Of particular interest are @origin/trunk@ (head of Ruby 1.9.x) and @origin/ruby_1_8@ (head of Ruby 1.8.x). Choose the appropriate branch for your hack and make a local branch from that:
 <pre>% git checkout -b my_feature origin/trunk</pre>
 Here I chose @origin/trunk@ for my feature's upstream branch.
 

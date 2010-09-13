@@ -31,7 +31,7 @@ Once you are so sure you should apply your changes worldwide, do so.
 h2. Delete your local branch
 
 Your local branch may be deleted after you have merged it into upstream repository.  But you should not be on that branch when you delete that.
-<pre>% git checkout master
+<pre>% git checkout trunk
 % git branch -d my_feature</pre>
 
 h2. Another hack

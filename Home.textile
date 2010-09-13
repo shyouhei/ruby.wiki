@@ -10,7 +10,7 @@ Another big reason for this repo for you is that when you fork this project, you
 
 h3. Q. Is this mirror out of date?
 
-A. Mainly due to ssh key passphrase, I have not made it fully automated to update the mirror.  I'm updating it quite often, but may have delay.
+A. Many thanks to Shugo Maeda and his team, I now have automated git<->svn synchronization script.  It runs every once per hour.
 
 h3. Q. I'm a committer and I want to commit to the Ruby's canonical repository, not by sending pull requests.  Can I?
 

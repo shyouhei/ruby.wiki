@@ -43,5 +43,3 @@ h2. Notes: deleting your local branch
 Your local branch may be deleted after you have merged it into upstream repository.  But you should not be on that branch when you delete that.
 <pre>% git checkout trunk
 % git branch -d my_feature</pre>
-
-<a href="http://freefilmstoday.com">Free Films Online</a>

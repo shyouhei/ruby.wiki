@@ -7,9 +7,14 @@ h2. Mise en place
 % git svn init -s --prefix=origin/ svn+ssh://svn@ci.ruby-lang.org/ruby
 % git svn fetch</pre>
 
-This might take quite a while (YMMV(Your Milage May Vary)).  Take a cup of coffee. Or three.
+This might take quite a while (YMMV(Your Mileage May Vary)).  Take a cup of coffee. Or three.
 
 After that, your repository behaves as if you converted ci-repository directly into git.
+
+h3. Alternative
+
+If you need to commit only to trunk, you can replace the @git svn init@ line above by
+<pre><code>% git svn init --prefix=origin/ -Ttrunk svn+ssh://svn@ci.ruby-lang.org/ruby</code></pre> which will be a lot quicker.
 
 h2. Create a branch.
 

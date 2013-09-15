@@ -3,7 +3,7 @@ h1. Non-committer's howto to join our development
 If you don't have a direct access to the Ruby's canonical repository, you can still collaborate with us by cloning this repository.
 
 First you have to clone this repository.
-<pre>% git clone git://github.com/shyouhei/ruby.git</pre>
+<pre>% git clone git://github.com/ruby/ruby.git</pre>
 Then you'd better create your own branch.
 <pre>% git checkout -b mybranch origin/trunk</pre>
 A tip here is that Ruby's canonical repository is maintained using Subversion so origin/trunk is the "edge" branch.
@@ -11,7 +11,7 @@ A tip here is that Ruby's canonical repository is maintained using Subversion so
 You can edit the checked-out ruby source code as you like.  Commit occasionally.  Also take a look at the "Redmine wiki":http://redmine.ruby-lang.org/wiki/ruby/CommitterHowto, where some rules & manners for the project are pointed out.  You might also see "Matz's guide to patch writers":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/25139 to be valuable. If you want your branch to be merged, you should better obey that.
 <pre>% git commit -a -m 'write a detailed commit log'</pre>
 
-Once you think it is OK to merge your branch into upstream/trunk, next thing you have to do is to fork my project.  Go to my "github project page":http://github.com/shyouhei/ruby/tree and click that fork button.  Once you have forked, you should have your clone URL like git@github.com:${yournick}/ruby.git.  Add that to your repository's remote,
+Once you think it is OK to merge your branch into upstream/trunk, next thing you have to do is to fork my project.  Go to my "github project page":http://github.com/ruby/ruby/tree and click that fork button.  Once you have forked, you should have your clone URL like git@github.com:${yournick}/ruby.git.  Add that to your repository's remote,
 <pre>% git remote add github git@github.com:${yournick}/ruby.git</pre>
 and push your branch.
 <pre>% git push github mybranch</pre>

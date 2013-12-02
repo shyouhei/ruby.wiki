@@ -1,25 +1,37 @@
-h1. Non-committer's howto to join our development
+h1. Non-committer's HOWTO to join our development
 
-If you don't have a direct access to the Ruby's canonical repository, you can still collaborate with us by cloning this repository.
+If you don't have direct access to Ruby's canonical repository, you can still collaborate with us by cloning this repository.
 
-First you have to clone this repository.
+First, clone this repository:
+
 <pre>% git clone git://github.com/ruby/ruby.git</pre>
-Then you'd better create your own branch.
-<pre>% git checkout -b mybranch origin/trunk</pre>
-A tip here is that Ruby's canonical repository is maintained using Subversion so origin/trunk is the "edge" branch.
 
-You can edit the checked-out ruby source code as you like.  Commit occasionally.  Also take a look at the "Redmine wiki":http://redmine.ruby-lang.org/wiki/ruby/CommitterHowto, where some rules & manners for the project are pointed out.  You might also see "Matz's guide to patch writers":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/25139 to be valuable. If you want your branch to be merged, you should better obey that.
+Next, we recommend that you create your own branch:
+
+<pre>% git checkout -b mybranch origin/trunk</pre>
+
+A tip here is that Ruby's canonical repository is maintained using Subversion.  origin/trunk is the "edge" branch.
+
+You can edit the checked-out Ruby source code as you like.  We prefer small, focused commits.  This makes it easier for the Ruby maintainers to understand your contribution and determine where it will fit best into the source.  Also take a look at the "Redmine wiki":http://redmine.ruby-lang.org/wiki/ruby/CommitterHowto, where some rules and manners for the project are pointed out.  You might also find "Matz's guide to patch writers":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/25139 to be valuable. Patches that conform to these expectations are those most likely to be merged.
+
+Commit your changes with: 
+
 <pre>% git commit -a -m 'write a detailed commit log'</pre>
 
-Once you think it is OK to merge your branch into upstream/trunk, next thing you have to do is to fork the project.  Go to the "github project page":http://github.com/ruby/ruby/tree and click that fork button.  Once you have forked, you should have your clone URL like git@github.com:${yournick}/ruby.git.  Add that to your repository's remote,
+Once you think it is OK to merge your branch into upstream/trunk, fork the project.  Go to the "github project page":http://github.com/ruby/ruby/tree and click the fork button.  Once you have forked, you should have your clone URL like git@github.com:${yournick}/ruby.git.  Add that to your repository's remote:
+
 <pre>% git remote add github git@github.com:${yournick}/ruby.git</pre>
-and push your branch.
+
+and push your local branch to your newly-forked respository:
+
 <pre>% git push github mybranch</pre>
 
-Then send me a pull request.  I cannot promise (that depends on your branch's content,) but I may perhaps merge your branch to mine.
+Then send me, shyouhei, a pull request.  While I cannot promise that I can accept all pull requests, that depends on your branch's content of course, if appropriate, I may merge your branch to mine.
 
 h2. Feature requests vs.  Bug fixes
 
-I sometimes reply to you saying "send us a feature request", because a pull request to improve ruby should be peer-reviewed by core team.  It is fairly simple to do so, just visit http://redmine.ruby-lang.org/projects/ruby/issues/new and submit a "Tracker: Feature" issue.  I can merge your changes once you have persuaded them.
+Sometimes I might reply to you requesting that you to "send us a feature request".  Some requests are far-reaching and will impact many maintainers' tasks and goals.  In this case the change should be peer-reviewed by the core team.  It is simple to do so.  Visit "http://redmine.ruby-lang.org/projects/ruby/issues/new":http://redmine.ruby-lang.org/projects/ruby/issues/new and submit a "Tracker: Feature" issue.  I can merge your changes once you have persuaded them.
 
-OTOH I can directly pull your changes when that is a fix for some issue(s).  Don't hesitate to request me first.  When needed I will redirect you to the redmine.
+If you are unsure as to which medium is appropriate, don't hesitate to contact me first.  When needed I will redirect you to the Redmine site.
+
+Thank you for wanting to make this language we both love better!

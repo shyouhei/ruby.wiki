@@ -50,4 +50,4 @@ Your local branch may be deleted after you have merged it into upstream reposito
 % git branch -d my_feature</pre>
 
 h2. Appendix
-* Other tips and manners are seen on Redmine. [[http://redmine.ruby-lang.org/wiki/ruby/CommitterHowto]]
+* Other tips and manners are seen on Redmine. [[https://bugs.ruby-lang.org/projects/ruby/wiki/CommitterHowto]]

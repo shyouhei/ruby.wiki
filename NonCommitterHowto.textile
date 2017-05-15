@@ -30,7 +30,7 @@ Then send me, shyouhei, a pull request.  While I cannot promise that I can accep
 
 h2. Feature requests vs.  Bug fixes
 
-Sometimes I might reply to you requesting that you to "send us a feature request".  Some requests are far-reaching and will impact many maintainers' tasks and goals.  In this case the change should be peer-reviewed by the core team.  It is simple to do so.  Visit "http://redmine.ruby-lang.org/projects/ruby/issues/new":http://redmine.ruby-lang.org/projects/ruby/issues/new and submit a "Tracker: Feature" issue.  I can merge your changes once you have persuaded them.
+Sometimes I might reply to you requesting that you to "send us a feature request".  Some requests are far-reaching and will impact many maintainers' tasks and goals.  In this case the change should be peer-reviewed by the core team.  It is simple to do so.  Visit "https://bugs.ruby-lang.org/projects/ruby/issues/new":https://bugs.ruby-lang.org/projects/ruby/issues/new and submit a "Tracker: Feature" issue.  I can merge your changes once you have persuaded them.
 
 If you are unsure as to which medium is appropriate, don't hesitate to contact me first.  When needed I will redirect you to the Redmine site.
 

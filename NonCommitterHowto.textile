@@ -12,7 +12,7 @@ Next, we recommend that you create your own branch:
 
 A tip here is that Ruby's canonical repository is maintained using Subversion.  origin/trunk is the "edge" branch.
 
-You can edit the checked-out Ruby source code as you like.  We prefer small, focused commits.  This makes it easier for the Ruby maintainers to understand your contribution and determine where it will fit best into the source.  Also take a look at the "Redmine wiki":http://redmine.ruby-lang.org/wiki/ruby/CommitterHowto, where some rules and manners for the project are pointed out.  You might also find "Matz's guide to patch writers":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/25139 to be valuable. Patches that conform to these expectations are those most likely to be merged.
+You can edit the checked-out Ruby source code as you like.  We prefer small, focused commits.  This makes it easier for the Ruby maintainers to understand your contribution and determine where it will fit best into the source.  Also take a look at the "Redmine wiki":https://redmine.ruby-lang.org/projects/ruby/wiki/CommitterHowto, where some rules and manners for the project are pointed out.  You might also find "Matz's guide to patch writers":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/25139 to be valuable. Patches that conform to these expectations are those most likely to be merged.
 
 Commit your changes with: 
 
